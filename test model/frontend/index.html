@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Plant Disease Test</title>
+</head>
+<body>
+
+<h2>Plant Disease Detector</h2>
+
+<input type="file" id="imageInput">
+<br><br>
+<button onclick="analyze()">Analyze</button>
+
+<p id="result"></p>
+
+<script>
+function analyze() {
+  const file = document.getElementById("imageInput").files[0];
+  if (!file) {
+    alert("Image select karo");
+    return;
+  }
+
+  const fd = new FormData();
+  fd.append("image", file);
+
+  fetch("http://localhost:5000/analyze", {
+    method: "POST",
+    body: fd
+  })
+  .then(res => res.json())
+  .then(data => {
+    document.getElementById("result").innerText =
+      "Disease: " + data.disease;
+  })
+  .catch(err => {
+    document.getElementById("result").innerText =
+      "Backend error";
+  });
+}
+</script>
+
+</body>
+</html>
+c0693e4e2b2901b77006389482db16ff

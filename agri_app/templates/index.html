@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Agriculture Advisor</title>
+</head>
+<body>
+
+<h2>AI Crop Recommendation</h2>
+
+<form method="post">
+    State: <input name="state" required><br><br>
+    District: <input name="district" required><br><br>
+    Season:
+    <select name="season">
+        <option value="rabi">Rabi</option>
+        <option value="kharif">Kharif</option>
+        <option value="zaid">Zaid</option>
+    </select><br><br>
+    Area (ha): <input type="number" name="area" required><br><br>
+    Rainfall (mm): <input type="number" name="rainfall" required><br><br>
+
+    <button type="submit">Predict</button>
+</form>
+
+{% if result %}
+<hr>
+📍 Location: {{ result.location }}<br>
+🌱 Recommended Crop: {{ result.Crop }}<br>
+🌾 Expected Yield: {{ result.Yield }} ton/ha<br>
+📦 Expected Production: {{ result.Production }} ton<br>
+💧 Irrigation Needed: {{ result.Irrigation }} mm/week<br>
+🧪 Fertilizer (kg/ha): {{ result.NPK }}
+{% endif %}
+
+</body>
+</html>

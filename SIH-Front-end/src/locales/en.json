@@ -1,0 +1,38 @@
+{
+  "home": "Home",
+  "history": "History",
+  "market": "Market",
+  "season": "Season",
+  "schemes": "Schemes",
+  "expert": "Expert",
+
+  "login": "Login",
+  "logout": "Logout",
+  "register": "Register",
+  "profile": "Profile",
+
+  "welcome": "Welcome to Smart Farming",
+  "description": "Grow smarter with technology",
+
+  "loading": "Loading...",
+  "noData": "No data found",
+
+  "cards": {
+    "disease": {
+      "title": "Disease Detection",
+      "description": "Detect plant diseases instantly"
+    },
+    "weather": {
+      "title": "Weather Forecast",
+      "description": "Check real-time weather updates"
+    },
+    "market": {
+      "title": "Market Prices",
+      "description": "Get today's crop market prices"
+    },
+    "expert": {
+      "title": "Ask Expert",
+      "description": "Get advice from agriculture experts"
+    }
+  }
+}
